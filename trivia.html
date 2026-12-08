@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Play a true-or-false quiz about Brigham Young University campus life and traditions.">
+  <title>Cougar Trivia! | First Semester at BYU</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="trivia.css">
+  <script src="trivia.js" defer></script>
+</head>
+<body class="trivia-page">
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="site-header">
+    <div class="wrap bar">
+      <a class="wordmark" href="index.html">First Semester</a>
+      <nav aria-label="Site navigation"><a href="index.html">Back to the semester</a></nav>
+    </div>
+  </header>
+  <main id="main" class="wrap trivia-layout">
+    <div class="trivia-intro">
+      <p class="eyebrow">Brigham Young University</p>
+      <h1>Cougar <em>Trivia!</em></h1>
+      <p class="lede">From the snack stand to the side of Y Mountain, how well do you know BYU?</p>
+      <figure class="media trivia-photo">
+        <img src="media/semester-2164.jpg" alt="Two BYU fans in blue holding a Cougar Tail in the stands.">
+      </figure>
+    </div>
+
+    <section class="quiz-card" aria-label="True-or-false quiz">
+      <noscript><p>Enable JavaScript to play Cougar Trivia.</p></noscript>
+      <div id="game" hidden>
+        <div class="bar quiz-meta">
+          <span id="round"></span>
+          <span id="score"></span>
+        </div>
+        <progress id="progress" value="0" aria-label="Questions answered"></progress>
+        <h2 id="question" tabindex="-1"></h2>
+        <div class="quiz-actions" role="group" aria-label="Choose true or false">
+          <button class="quiz-button" type="button" data-answer="true">True</button>
+          <button class="quiz-button" type="button" data-answer="false">False</button>
+        </div>
+        <div class="quiz-feedback" id="feedback" hidden>
+          <p id="result" tabindex="-1"></p>
+          <p id="explanation"></p>
+          <a id="source">Read the BYU source</a>
+        </div>
+        <button class="quiz-button primary" id="next" type="button" hidden>Next question</button>
+      </div>
+      <div id="finish" hidden>
+        <p class="eyebrow">Final score</p>
+        <h2 id="final-score" tabindex="-1"></h2>
+        <p id="sendoff"></p>
+        <button class="quiz-button primary" id="replay" type="button">Play again</button>
+      </div>
+    </section>
+  </main>
+</body>
+</html>
